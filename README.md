@@ -4,9 +4,9 @@
 
 ## Why now?
 
-**What if the next clue comes from your garage?** In 1937, radio engineer Grote Reber built a telescope in his backyard. With it, he made the [first radio map of the sky](https://www.gb.nrao.edu/GBTopsdocs/primer/reber_s_prototype_radio_tel.htm).
+**What if the next clue comes from your kitchen table?** In 1937, radio engineer Grote Reber built a telescope in his backyard. With it, he made the [first radio map of the sky](https://www.gb.nrao.edu/GBTopsdocs/primer/reber_s_prototype_radio_tel.htm).
 
-A mechanic, a statistician and a physicist can look at the same strange reading and think of three different ways to test it. Today, you can sit at your kitchen table, open a [public catalogue of stars](https://zenodo.org/records/7629240) and ask AI to explain the math or help write code to test a hunch.
+A mechanic, a statistician and a physicist can look at the same strange reading and think of three different ways to test it. Today, you can open a [public catalogue of stars](https://zenodo.org/records/7629240) and ask AI to explain the math or help write code to test a hunch.
 
 We want people around the world to [contribute their ideas, AI tokens and spare computing time](docs/collaboration.md). With permission, we’d use reviewed contributions, including failed tests, to [train a model specifically for gravity research](docs/learning-loop.md). Could a model that learns how one person caught a hidden assumption spot it in a different study? Could it suggest a test none of us thought to run?
 
