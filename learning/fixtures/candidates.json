@@ -1,0 +1,5 @@
+[
+  {"id":"synthetic-1","group":"toy-study","source":"https://example.org/synthetic-observation","payload_sha256":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","reviewed":true,"training_opt_in":true,"license":"CC0-1.0"},
+  {"id":"synthetic-2","group":"toy-holdout","source":"https://example.org/synthetic-different-source","payload_sha256":"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb","reviewed":true,"training_opt_in":true,"license":"CC-BY-4.0"},
+  {"id":"synthetic-3","group":"toy-uncleared","source":"https://example.org/synthetic-unreviewed","payload_sha256":"cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc","reviewed":false,"training_opt_in":false,"license":"unknown"}
+]
